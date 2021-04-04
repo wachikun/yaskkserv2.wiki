@@ -55,5 +55,5 @@ $ yaskkserv2_make_dictionary --utf8 --dictionary-filename=SKK-JISYO.total+zipcod
 ## yaskkserv2 の起動
 
 ``` sh
-yaskkserv2 --google-suggest --google-cache-filename=/tmp/yaskkserv2_test.cache.utf8 /home/wac/local/emacs-trunk/share/skk/SKK-JISYO.total+zipcode+kancolle+emoji.yaskkserv2.utf8
+yaskkserv2 --google-suggest --google-cache-filename=/CACHE-PATH/yaskkserv2_test.cache.utf8 /DIC-PATH/SKK-JISYO.total+zipcode+kancolle+emoji.yaskkserv2.utf8
 ```
