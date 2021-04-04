@@ -1,1 +1,1 @@
-Welcome to the yaskkserv2 wiki!
+- [[UTF 8 設定めも|UTF 8 設定めも]]
